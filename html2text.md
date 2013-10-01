@@ -1,6 +1,4 @@
-[html2text](https://github.com/aaronsw/html2text)
-
-html2text is a Python script that converts a page of HTML into clean, easy-to-read plain ASCII text. Better yet, that ASCII also happens to be valid Markdown (a text-to-HTML format).
+[html2text](https://github.com/aaronsw/html2text) is a Python script that converts a page of HTML into clean, easy-to-read plain ASCII text. Better yet, that ASCII also happens to be valid Markdown (a text-to-HTML format).
 
     $> python html2text.py -h
     Usage: html2text.py [(filename|url) [encoding]]
