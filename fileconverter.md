@@ -1,7 +1,13 @@
    A script that will convert all the files in a Directory to markdown.
 
-    $> python fileconverter.py 
-      usage: fileconverter.py [-h] path save
+    $> python fileconverter.py -h
+    usage: fileconverter.py [-h] path save
 
-**path**: Directory where files to be converted are located.    
-**save**: Directory where to save markdown files.    
+    Get all the pages from a file of links
+
+    positional arguments:
+      path        folder containing a raw files
+      save        folder to put clean files
+ 
+    optional arguments:
+      -h, --help  show this help message and exit
