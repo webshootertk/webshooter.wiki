@@ -1,4 +1,3 @@
-
 Webshooter is a command-line assistant to the static website generator
 [Hyde][hyde/hyde]. It produces Hyde-ready websites in the user's choice of
 layout and automates page creation and site configuration through user prompts
@@ -71,14 +70,8 @@ ways of specifying commits. See `man git-cherry-pick` for more info.
 
 When you're done, just `git commit`, add to the prepopulated commit message if
 you like, and you're ready to push.
-
-[hyde/hyde]:                 https://github.com/hyde/hyde
-[twitter/bootstrap]:         https://github.com/twitter/bootstrap
-[aims-group/one.5lab]:       https://github.com/aims-group/one.5lab
-[aims-group/hyde-bootstrap]: https://github.com/aims-group/hyde-bootstrap
-[aims-group/tshirt]:         https://github.com/aims-group/tshirt
   
-  $> python webshooter.py 
+    $> python webshooter.py 
 
     I was written in Python 3.x, but you're running me with Python 2.x! I was NOT
     tested with this version. Run anyway? [y/N] 
@@ -88,3 +81,10 @@ you like, and you're ready to push.
     commands:
       new              Interactively create a new website
       gen <site_path>  Regenerate the content for the site at `site_path`
+
+
+[hyde/hyde]:                 https://github.com/hyde/hyde
+[twitter/bootstrap]:         https://github.com/twitter/bootstrap
+[aims-group/one.5lab]:       https://github.com/aims-group/one.5lab
+[aims-group/hyde-bootstrap]: https://github.com/aims-group/hyde-bootstrap
+[aims-group/tshirt]:         https://github.com/aims-group/tshirt
