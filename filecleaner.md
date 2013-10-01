@@ -1,9 +1,15 @@
 A script to remove headers and footers, will remove x number of lines from the top and y number of lines from the bottom of all the files in a directory.
 
-    $> python filecleaner.py 
+    $> python filecleaner.py -h
     usage: filecleaner.py [-h] path save topfile bottomfile
 
-**path**: Directory files are in.    
-**save**: Directory to save cleaned files in.    
-**topfile**: Number of lines to remove from top of the file.    
-**bottomfile**: Number of lines to remove from bottom of the file.    
+    Get all the pages from a file of links
+
+    positional arguments:
+      path        folder containing a raw files
+      save        folder to put clean files
+      topfile     number of lines to skip at the start of the file (header, nav, menu ...
+      bottomfile  number of lines to skip at the bottom of the file (footer, nav, links ...
+
+    optional arguments:
+      -h, --help  show this help message and exit
