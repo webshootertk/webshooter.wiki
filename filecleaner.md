@@ -5,5 +5,5 @@ A script to remove headers and footers, will remove x number of lines from the t
 
 **path**: Directory files are in.    
 **save**: Directory to save cleaned files in.    
-**topfile**: Number of lines to remove from top of the file.
-**bottomfile**: Number of lines to remove from bottom of the file.
+**topfile**: Number of lines to remove from top of the file.    
+**bottomfile**: Number of lines to remove from bottom of the file.    
