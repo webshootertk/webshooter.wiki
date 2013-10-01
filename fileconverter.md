@@ -1,4 +1,4 @@
-   A script that will convert all the files in a Directory to markdown.
+A script that will convert all the files in a Directory to markdown.
 
     $> python fileconverter.py -h
     usage: fileconverter.py [-h] path save
