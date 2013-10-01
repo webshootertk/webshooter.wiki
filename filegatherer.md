@@ -1,6 +1,12 @@
 A script that will collect all the urls that are in a given file.
 
-    $> python filegatherer.py 
-      usage: filegatherer.py [-h] urlFile
+    $> python filegatherer.py -h
+    usage: filegatherer.py [-h] urlFile
 
-**urlFile**: file with a list of urls.    
+    Get all the pages from a file of links
+
+    positional arguments:
+      urlFile     file containing a list of URLs
+
+    optional arguments:
+      -h, --help  show this help message and exit
