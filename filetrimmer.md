@@ -3,12 +3,12 @@ A script to remove headers and footers, will remove x number of lines from the t
     $> python filetrimmer.py -h
     usage: filetrimmer.py [-h] path topfile bottomfile
 
-    Get all the pages from a file of links
+    removes X lines from top and Y lines from bottom of a file
 
     positional arguments:
-      path        folder containing long markdown
-      topfile     number of lines to remove from the top of the file (header, nav, menu ...
-      bottomfile  number of lines to remove from the bottom of the file (footer, nav, links ...
+      path        folder containing files
+      topfile     number of lines to remove from the top of the file (header, nav, menu)
+      bottomfile  number of lines to remove from the bottom of the file (footer, nav, links)
 
     optional arguments:
       -h, --help  show this help message and exit
