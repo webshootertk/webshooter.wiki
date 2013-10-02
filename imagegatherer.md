@@ -1,4 +1,4 @@
-A script to download all the images from your html (raw) files.
+a script to download all the images from your html (raw) files.
 
 
     $> python imagegatherer.py -h
