@@ -7,7 +7,7 @@ A script that will call will gather, correct, and convert to markdown, as well a
   * [sitegatherer](https://github.com/aims-group/webshooter/wiki/sitegatherer)
 * [filecorrector](https://github.com/aims-group/webshooter/wiki/filecorrector)
 * [fileconverter](https://github.com/aims-group/webshooter/wiki/fileconverter) 
-* [imagegaterer](https://github.com/aims-group/webshooter/wiki/imagegatherer) 
+* [imagegaterer](https://github.com/aims-group/webshooter/wiki/imagegatherer)     
 
 
     ?> python webengine.py -h
@@ -23,7 +23,6 @@ A script that will call will gather, correct, and convert to markdown, as well a
 
     optional arguments:
       -h, --help  show this help message and exit
-
 
 Once this is completed you will have 4 directories.
 
