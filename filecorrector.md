@@ -1,4 +1,4 @@
-A script that will change all the `href` and `src` in image and link tags.
+a script that will change all the `href` and `src` in image and link tags.
 
     $> python filecorrector.py -h
     usage: filecorrector.py [-h] path save url img
