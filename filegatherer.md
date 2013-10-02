@@ -1,4 +1,4 @@
-A script that will collect all the urls that are in a given file.
+a script that will collect all the urls that are in a given file.
 
     $> python filegatherer.py -h
     usage: filegatherer.py [-h] urlFile save
