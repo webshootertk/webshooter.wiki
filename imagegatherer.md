@@ -4,7 +4,7 @@ A script to download all the images from your html (raw) files.
     $> python imagegatherer.py -h
     usage: imagegatherer.py [-h] path save domain
 
-    Get all the pages from a file of links
+    saves all images from a collection of html (raw) pages
 
     positional arguments:
       path        folder containing html (raw) files
