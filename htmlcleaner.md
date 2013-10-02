@@ -1,4 +1,4 @@
-A script to strip out html and leave the raw text.
+a script to strip out html and leave the raw text.
 
 
     $> python htmlcleaner.py -h
