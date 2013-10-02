@@ -1,4 +1,4 @@
-A script to get all the urls off of a single page. Use case, the Title Index from a wiki, which lists all the pages of that wiki.
+a script to get all the urls off of a single page. Use case, the Title Index from a wiki, which lists all the pages of that wiki.
 
 
     $> python urlgatherer.py -h
