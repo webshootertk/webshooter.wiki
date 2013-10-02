@@ -1,4 +1,4 @@
-A script to remove headers and footers, will remove x number of lines from the top and y number of lines from the bottom of all the files in a directory.
+a script to remove headers and footers, will remove x number of lines from the top and y number of lines from the bottom of all the files in a directory.
 
     $> python filecleaner.py -h
     usage: filecleaner.py [-h] path save topfile bottomfile
