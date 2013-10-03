@@ -2,18 +2,18 @@ How to set up your environment and get the site up at a high level
 
     All paths are generic 
 
+####Packages
+for centos 6.3 / Redhat
+
+    yum groupinstall "Development tools"
+    yum install zlib-devel bzip2-devel openssl-devel ncurses-devel
+    yum install python python-devel python-libs python-tools tix tix-devel tkinter yum
+
+####Python
 We need python 2.7 or higher
 
     which python
     python --version
-
-for centos 6.3 - [import yum](http://www.centos.org/modules/newbb/print.php?form=1&topic_id=39589&forum=37&order=ASC&start=0)
-
-    yum groupinstall "Development tools"
-    yum install zlib-devel
-    yum install bzip2-devel
-    yum install openssl-devel
-    yum install ncurses-devel
 
 if below 2.7
 
@@ -42,3 +42,5 @@ now that we have python 2.7 and pip 2.7 we can install python packages
 
     /usr/local/bin/pip-2.7 install X (--cert=/usr/ssl/certs/localcerts) if needed
     hyde, beautifulsoup4, html5lib, requests, yum,
+
+[import yum](http://www.centos.org/modules/newbb/print.php?form=1&topic_id=39589&forum=37&order=ASC&start=0)
