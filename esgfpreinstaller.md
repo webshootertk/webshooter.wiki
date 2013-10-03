@@ -19,7 +19,7 @@ if below 2.7
 
     cd ~/workbench
 
-    wget http://python.org/ftp/python/2.7.3/Python-2.7.3.tar.bz2 --no-check-certificate
+    wget http://python.org/ftp/python/2.7.3/Python-2.7.3.tar.bz2 --no-check-certificate 
     tar xf Python-2.7.3.tar.bz2
     cd Python-2.7.3
     ./configure
