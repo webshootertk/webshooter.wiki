@@ -7,7 +7,7 @@ We need python 2.7 or higher
     which python
     python --version
 
-for centos 6.3
+for centos 6.3 - [import yum](http://www.centos.org/modules/newbb/print.php?form=1&topic_id=39589&forum=37&order=ASC&start=0)
 
     yum groupinstall "Development tools"
     yum install zlib-devel
@@ -40,4 +40,5 @@ if below 2.7
 
 now that we have python 2.7 and pip 2.7 we can install python packages
 
-    /usr/local/bin/pip-2.7 install hyde (--cert=/usr/ssl/certs/localcerts) if needed
+    /usr/local/bin/pip-2.7 install X (--cert=/usr/ssl/certs/localcerts) if needed
+    hyde, beautifulsoup4, html5lib, requests, yum,
