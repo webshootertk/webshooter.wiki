@@ -43,4 +43,6 @@ now that we have python 2.7 and pip 2.7 we can install python packages
     /usr/local/bin/pip-2.7 install X (--cert=/usr/ssl/certs/localcerts) if needed
     hyde, beautifulsoup4, html5lib, requests, yum,
 
-[import yum](http://www.centos.org/modules/newbb/print.php?form=1&topic_id=39589&forum=37&order=ASC&start=0)
+import yum
+[broke](http://www.centos.org/modules/newbb/print.php?form=1&topic_id=39589&forum=37&order=ASC&start=0)
+[help](http://www.plugged.in/linux/using-the-python-api-for-yum.html)
