@@ -10,7 +10,7 @@ for centos 6.3 / Redhat
     yum install python python-devel python-libs python-tools tix tix-devel tkinter yum
 
 ####Python
-We need python 2.7 or higher (has worked with python 2.6.6)
+We recommend python 2.7 or higher
 
     which python
     python --version
@@ -41,8 +41,7 @@ if below 2.7
 now that we have python 2.7 and pip 2.7 we can install python packages
 
     /usr/local/bin/pip-2.7 install X (--cert=/usr/ssl/certs/localcerts) if needed
-    hyde, beautifulsoup4, html5lib, requests, yum,
-
+    
 import yum
 [broke](http://www.centos.org/modules/newbb/print.php?form=1&topic_id=39589&forum=37&order=ASC&start=0)
 [help](http://www.plugged.in/linux/using-the-python-api-for-yum.html)
