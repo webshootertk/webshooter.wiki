@@ -10,7 +10,7 @@ for centos 6.3 / Redhat
     yum install python python-devel python-libs python-tools tix tix-devel tkinter yum
 
 ####Python
-We need python 2.7 or higher
+We need python 2.7 or higher (has worked with python 2.6.6)
 
     which python
     python --version
