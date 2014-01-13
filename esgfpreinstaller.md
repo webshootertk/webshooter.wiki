@@ -19,11 +19,10 @@ if below 2.7
 
     cd ~/workbench
 
-    wget http://python.org/ftp/python/2.7.3/Python-2.7.3.tar.bz2 --no-check-certificate 
-    tar xf Python-2.7.3.tar.bz2
-    cd Python-2.7.3
-    ./configure
-    make && make altinstall
+    wget http://www.python.org/ftp/python/2.7.6/Python-2.7.6.tgz --no-check-certificate 
+    tar xf Python-2.7.6.tgz 
+    cd Python-2.7.6
+    ./configure    
     cd ../
     
     wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz --no-check-certificate
