@@ -3,7 +3,7 @@ How to set up your environment and get the site up at a high level
     All paths are generic 
 
 ####Packages
-for centos 6.3 / Redhat
+for centos6 / Redhat6
 
     yum groupinstall "Development tools"
     yum install zlib-devel bzip2-devel openssl-devel ncurses-devel
