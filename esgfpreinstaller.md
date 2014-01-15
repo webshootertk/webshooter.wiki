@@ -10,7 +10,7 @@ for centos6 / Redhat6
     yum install python python-devel python-libs python-tools tix tix-devel tkinter yum
 
 ####Python
-We recommend python 2.7 or higher
+We recommend python 2.7 or higher (will run on most version of python but the esgf stack requires 2.7)
 
     which python
     python --version
