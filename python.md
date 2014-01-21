@@ -57,3 +57,5 @@ now that we have python 3.3 and pip 3.3 we can install python packages
 
 ### Virtual ENV
 * [Chris Scott](http://iamzed.com/2009/05/07/a-primer-on-virtualenv/)
+
+        virtualenv -p /path/to/bin/python2.7 env
