@@ -1,5 +1,5 @@
-    boldcleanup.py -h
-    usage: boldcleanup.py [-h] path
+    bold_cleanup.py -h
+    usage: bold_cleanup.py [-h] path
 
     removes all ** from every file in the path
 
