@@ -1,3 +1,6 @@
+##Webshooter wiki
+
+##Python
 ###Installing / Upgrading Python
 * [current support versions](http://www.python.org/getit/)
 

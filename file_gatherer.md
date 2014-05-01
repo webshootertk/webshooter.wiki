@@ -1,14 +1,15 @@
 a script that will collect all the urls that are in a given file.
 
-    $> python file_gatherer.py -h
-    usage: file_gatherer.py [-h] urlFile save
+    python file_corrector.py -h
+    usage: file_corrector.py [-h] path save url img
 
-    gets all files from a list of urls
-
+    converts all the href and scr to point to full path / different location
+    
     positional arguments:
-      urlFile     file containing a list of urls
-      save        folder name to save htlm (raw) files in
-
+      path        folder containing html (raw) files
+      save        folder to put converted html files
+      url         What is the full path / new url for page links
+      img         What is the full path / new url for images
+    
     optional arguments:
       -h, --help  show this help message and exit
-

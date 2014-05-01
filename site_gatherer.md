@@ -12,3 +12,4 @@ a script that will wget a whole website
 
     optional arguments:
       -h, --help  show this help message and exit
+

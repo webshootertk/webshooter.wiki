@@ -1,7 +1,6 @@
 a script to strip out html and leave the raw text.
 
-
-    $> python html_cleaner.py -h
+    python html_cleaner.py -h
     usage: html_cleaner.py [-h] [--preserve PRESERVE] infile outfile
 
     extracts text from body of an HTML document
