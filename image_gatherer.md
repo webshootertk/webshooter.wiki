@@ -1,8 +1,8 @@
 a script to download all the images from your html (raw) files.
 
 
-    $> python imagegatherer.py -h
-    usage: imagegatherer.py [-h] path save domain
+    $> python image_gatherer.py -h
+    usage: image_gatherer.py [-h] path save domain
 
     saves all images from a collection of html (raw) pages
 
