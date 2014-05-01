@@ -1,7 +1,7 @@
-    bold_cleanup.py -h
+    python bold_cleanup.py -h
     usage: bold_cleanup.py [-h] path
 
-    removes all ** from every file in the path
+    removes all bad bold and italic markup
 
     positional arguments:
       path        folder containing html (raw) files
