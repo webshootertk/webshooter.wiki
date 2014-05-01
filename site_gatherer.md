@@ -1,7 +1,7 @@
 a script that will wget a whole website
 
-    python sitegatherer.py -h
-    usage: sitegatherer.py [-h] url user passwd
+    python site_gatherer.py -h
+    usage: site_gatherer.py [-h] url user passwd
 
     wget -r --wait=7 --random-wait --no-check-certificate --user=X --passwd=Y URL
 
