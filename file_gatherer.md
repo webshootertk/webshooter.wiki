@@ -1,7 +1,7 @@
 a script that will collect all the urls that are in a given file.
 
-    $> python filegatherer.py -h
-    usage: filegatherer.py [-h] urlFile save
+    $> python file_gatherer.py -h
+    usage: file_gatherer.py [-h] urlFile save
 
     gets all files from a list of urls
 
