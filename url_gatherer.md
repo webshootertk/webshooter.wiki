@@ -1,8 +1,8 @@
 a script to get all the urls off of a single page. Use case, the Title Index from a wiki, which lists all the pages of that wiki.
 
 
-    $> python urlgatherer.py -h
-    usage: urlgatherer.py [-h] url urlFile
+    $> python url_gatherer.py -h
+    usage: url_gatherer.py [-h] url urlFile
 
     Get all links on a page and save to a file
 
