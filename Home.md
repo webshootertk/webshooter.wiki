@@ -42,13 +42,13 @@ now that we have python 2.7 and pip 2.7 we can install python packages
     make && make altinstall
     cd ../
     
-    wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz --no-check-certificate
+    wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz#md5=01026f87978932060cc86c1dc527903e --no-check-certificate
     tar -zxvf setuptools-1.1.4.tar.gz 
     cd setuptools-1.1.4
     /usr/local/bin/python3.3 setup.py install
     cd ../
     
-    wget http://pypi.python.org/packages/source/p/pip/pip-1.4.1.tar.gz --no-check-certificate
+    wget https://pypi.python.org/packages/source/s/setuptools/setuptools-5.3.tar.gz#md5=f4e0aa872b3e64de38c5acb478c9452b --no-check-certificate
     tar -zxvf pip-1.4.1.tar.gz
     cd pip-1.4.1
     /usr/local/bin/python3.3 setup.py install
