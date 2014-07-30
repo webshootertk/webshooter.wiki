@@ -1,1 +1,0 @@
-Simple script to poll all the AIMS group web sites and up date the status page on the http://aims.llnl.gov/wiki
