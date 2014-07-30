@@ -1,1 +1,0 @@
-simple script to poll all the ESGF nodes and up date the status page on the http://esgf.org/wiki
