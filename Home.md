@@ -48,7 +48,7 @@ now that we have python 2.7 and pip 2.7 we can install python packages
     /usr/local/bin/python3.3 setup.py install
     cd ../
     
-        wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz#md5=01026f87978932060cc86c1dc527903e --no-check-certificate
+    wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz#md5=01026f87978932060cc86c1dc527903e --no-check-certificate
     tar -zxvf pip-1.5.6.tar.gz
     cd pip-1.5.6
     /usr/local/bin/python3.3 setup.py install
