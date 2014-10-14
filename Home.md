@@ -6,12 +6,12 @@
 
 First try using your package manager, else install from source
 
-### [Python 2.7.6](http://www.python.org/getit/releases/2.7.6/)
+### [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
  cd ~/workbench
 
-    wget http://www.python.org/ftp/python/2.7.6/Python-2.7.6.tgz --no-check-certificate 
-    tar xf Python-2.7.6.tgz 
-    cd Python-2.7.6
+    wget --no-check-certificate https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
+    tar xf Python-2.7.8.tar.zx 
+    cd Python-2.7.8
     ./configure
     make && make altinstall    
     cd ../
