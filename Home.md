@@ -12,7 +12,7 @@ First try using your package manager, else install from source
     wget --no-check-certificate https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
     tar xf Python-2.7.8.tar.zx 
     cd Python-2.7.8
-    ./configure
+    ./configure  || if not root || ./configure --prefix=~/workbench/Python2.7.8
     make && make altinstall    
     cd ../
     
