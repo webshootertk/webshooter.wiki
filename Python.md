@@ -1,30 +1,27 @@
-##Webshooter wiki
-
-##Python
 ###Installing / Upgrading Python
 * [current support versions](http://www.python.org/getit/)
 
 First try using your package manager, else install from source
 
-### [Python 2.7.8](http://www.python.org/getit/releases/2.7.8/)
+### Python 2.x.y]
  cd ~/workbench
 
-    wget --no-check-certificate https://www.python.org/ftp/python/2.7.8/Python-2.7.8.tar.xz
-    tar xf Python-2.7.8.tar.zx 
-    cd Python-2.7.8
+    wget --no-check-certificate https://www.python.org/ftp/python/2.x.y/Python-2.x.y.tar.xz
+    tar xf Python-2.x.y.tar.zx 
+    cd Python-2.x.y
     ./configure --prefix=/Users/username/workbench/Python2
     make && make install    
     cd ../
     
-    wget https://pypi.python.org/packages/source/s/setuptools/setuptools-1.1.4.tar.gz --no-check-certificate
-    tar -zxvf setuptools-1.1.4.tar.gz 
-    cd setuptools-1.1.4
+    wget https://pypi.python.org/packages/source/s/setuptools/setuptools-x.y.z.tar.gz --no-check-certificate
+    tar -zxvf setuptools-x.y.z.tar.gz 
+    cd setuptools-x.y.z
     /Users/username/workbench/python2 setup.py install --user
     cd ../
     
-    wget http://pypi.python.org/packages/source/p/pip/pip-1.4.1.tar.gz --no-check-certificate
-    tar -zxvf pip-1.4.1.tar.gz
-    cd pip-1.4.1
+    wget http://pypi.python.org/packages/source/p/pip/pip-x.y.z.tar.gz --no-check-certificate
+    tar -zxvf pip-x.y.z.tar.gz
+    cd pip-x.y.z
     /Users/username/workbench/python2 setup.py install --user
     cd ../
 
@@ -32,7 +29,7 @@ now that we have python 2.7 and pip 2.7 we can install python packages
 
     /Users/username/.local/bin/pip-2.7 install X (--cert=/usr/ssl/certs/localcerts) if needed
 
-### [Python 3.3.3](http://www.python.org/getit/releases/3.3.3/)
+### Python 3.x.y
  cd ~/workbench
 
     wget http://www.python.org/ftp/python/3.3.3/Python-3.3.3.tgz --no-check-certificate 
@@ -42,15 +39,15 @@ now that we have python 2.7 and pip 2.7 we can install python packages
     make && make install
     cd ../
     
-    wget https://pypi.python.org/packages/source/s/setuptools/setuptools-5.3.tar.gz#md5=f4e0aa872b3e64de38c5acb478c9452b --no-check-certificate
-    tar -zxvf setuptools-5.3.tar.gz 
-    cd setuptools-5.3
+    wget https://pypi.python.org/packages/source/s/setuptools/setuptools-x.y.z.tar.gz --no-check-certificate
+    tar -zxvf setuptools-x.y.z.tar.gz 
+    cd setuptools-x.y.z
     /Users/username/workbench/python3 setup.py install --user
     cd ../
     
-    wget https://pypi.python.org/packages/source/p/pip/pip-1.5.6.tar.gz#md5=01026f87978932060cc86c1dc527903e --no-check-certificate
-    tar -zxvf pip-1.5.6.tar.gz
-    cd pip-1.5.6
+    wget https://pypi.python.org/packages/source/p/pip/pip-x.y.z.tar.gz --no-check-certificate
+    tar -zxvf pip-x.y.z.tar.gz
+    cd pip-x.y.z
     /Users/username/workbench/python3 setup.py install --user
     cd ../
 
